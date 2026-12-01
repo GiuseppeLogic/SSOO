@@ -28,7 +28,7 @@ std::unexpected<std::system_error> system_error_from_errno(std::string context) 
 }
 
 void print_usage(std::string_view program_name) {
-  std::cerr << std::format("uso: {} [-z | -j | -x] ORIGEN DESTINO\n", program_name);
+  std::cerr << std::format("Uso: {} [-z | -j | -x] ORIGEN DESTINO\n", program_name);
 }
 
 std::expected<Options, ParseArgsError> parse_arguments(int argc, char* argv[]) {
@@ -135,6 +135,7 @@ std::optional<std::string> find_command(std::string_view command) {
 
   return std::nullopt;
 }
+
 
 std::string get_compression_extension(Options::CompressionType compression) {
   switch (compression) {
